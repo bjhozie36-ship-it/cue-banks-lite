@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+
+config/name="Cue Banks Lite Test"
+config/features=PackedStringArray("4.2")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cue_banks_lite/plugin.cfg")
